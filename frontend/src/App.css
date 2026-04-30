@@ -1,0 +1,130 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6fa;
+  color: #333;
+}
+
+/* ===== MAIN APP CONTAINER ===== */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #111;
+}
+
+/* ===== FORM BOX ===== */
+.form-box {
+  width: 50%;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-box textarea {
+  height: 100px;
+  resize: none;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #333;
+}
+
+/* ===== BLOG LIST ===== */
+.blog-list {
+  width: 60%;
+  margin: 30px auto;
+}
+
+/* ===== BLOG CARD ===== */
+.blog-card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.blog-card:hover {
+  transform: translateY(-2px);
+}
+
+.blog-card h3 {
+  margin: 0;
+  color: #111;
+}
+
+.blog-card p {
+  margin: 8px 0;
+  color: #555;
+  line-height: 1.4;
+}
+
+.blog-card small {
+  color: #777;
+}
+
+/* ===== BUTTONS ===== */
+.blog-card button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.blog-card button:first-of-type {
+  background: #3498db;
+  color: white;
+}
+
+.blog-card button:last-of-type {
+  background: #e74c3c;
+  color: white;
+}
+
+.blog-card button:hover {
+  opacity: 0.85;
+}
+
+/* ===== EDIT MODE INPUTS ===== */
+.blog-card input,
+.blog-card textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
